@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Endereços das Unidades</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Work+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header class="hero" id="topo">
+      <div class="filters">
+        <div class="filter-item">
+          <label for="grupoSelect">Grupo</label>
+          <select id="grupoSelect">
+            <option value="">Todos os grupos</option>
+          </select>
+        </div>
+        <div class="filter-item">
+          <label for="unidadeSelect">Unidade</label>
+          <select id="unidadeSelect">
+            <option value="">Todas as unidades</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="cards" id="cards"></section>
+    </main>
+
+    <button class="back-top" id="backTop" aria-label="Voltar ao topo">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

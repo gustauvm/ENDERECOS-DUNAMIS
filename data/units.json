@@ -1,0 +1,594 @@
+[
+  {
+    "nome": "ALPHAVILLE",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "R LAIDE BARBOSA DA SILVA, 46, PARQUE REBOUCAS, SAO PAULO - SP"
+  },
+  {
+    "nome": "BASE",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "BASE TECNICA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "BATERIAS CRAL",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "R CLAUDIO CESAR LOURENCO, 0229, JOSE REGINO, BAURU - SP"
+  },
+  {
+    "nome": "BIOCOR HOSPITAL",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "ALTO GUANDU, 671, CS 2, Sao paulo, belo horizonte - minas gerais"
+  },
+  {
+    "nome": "CEMED AUTONOMISTA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CEMED CATEQUESE",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "R CATEQUESE, 0693, VL GUILHERMINA, SAO PAULO - SP"
+  },
+  {
+    "nome": "CEMED ITAU",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CEMED MORUMBI",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CEMED PORTUGAL",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "R ALVARO DE CARVALHO, 0155, BELA VISTA, SAO PAULO - SP"
+  },
+  {
+    "nome": "CEMED SANTOS DUMONT",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV SANTOS DUMONT, 1318, SANTANA, SAO PAULO - SP"
+  },
+  {
+    "nome": "CEMED VIVALLE ACAZ",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV MAJOR MIGUEL NAKAMURA, 150, JD. AQUARIUS, SAO JOSE DOS CAMPOS - SP"
+  },
+  {
+    "nome": "CENTENARIO EMPREENDIMENTOS E PARTICAPACOES LTDA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "R QUATRO, 105, BARUERI, BARUERI - SP"
+  },
+  {
+    "nome": "CENTRO DO AUTISTA TEA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CLINIP CLINICA PEDIATRICA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV ANTONIO PIRES PIMENTEL, 349, CENTRO, BRAGANCA PAULISTA - SP"
+  },
+  {
+    "nome": "CLINIVAC ITAIM",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "R PROFESSOR CARLOS DE CARVALHO, 0005, ITAIM BIBI, SAO PAULO - SP"
+  },
+  {
+    "nome": "COLEGIO EDUARDO GOMES",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "COND EDIFICIO SAO LUIZ BERTRAND",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "R LUCIANO BRODOWSKI, 0014, VILA AMELIA, SAO PAULO - SP"
+  },
+  {
+    "nome": "CONDOMINIO FOLLOW",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CONDOMINIO G2 BRAS",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CONDOMINIO SAN SEBASTIAN",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R ANTONIO JACINTO, 303, VILA CAIUBA, SAO PAULO - SP"
+  },
+  {
+    "nome": "CONDOMINIO TEG VILA GILHERME",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CONDOMINIO VILLAGIO FELICITA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "CSC BRIGADEIRO",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA"
+    ],
+    "endereco": "AV BRIGADEIRO LUIS ANTONIO, 1126, BELA VISTA, SAO PAULO - SP"
+  },
+  {
+    "nome": "DUNAMIS INSS/PROCESSOS/RESCISAO INDIRETA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "EDIFICIO GARAGEM",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "R ALFREDO PUJOL, 0520, SANTANA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSP CEMED SINO BRASILEIRO",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "HOSPITAL ALPHA MED",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "AL SAO PAULO, 138, ALPHAVILLE INDUSTRIAL, BARUERI - SP"
+  },
+  {
+    "nome": "HOSPITAL ANALIA FRANCO",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "R AQUILES JORGE, 0001, VILA ANTONIETA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL ANTONIO AFONSO",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "R 14 DE JULHO, 0007, CENTRO, OSASCO - SP"
+  },
+  {
+    "nome": "HOSPITAL ASSUNÇÃO",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "AV JOAO FIRMINO, 0250, ASSUNCAO, SAO BERNARDO DO CAMPO - SP"
+  },
+  {
+    "nome": "HOSPITAL ATIBAIA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R DAS FIGUEIRAS, 155, ATIBAIA JARDIM, ATIBAIA - SP"
+  },
+  {
+    "nome": "HOSPITAL BARTIRA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R MARCOS PINENTE, 0808, VILA GUAIRA, SANTO ANDRE - SP"
+  },
+  {
+    "nome": "HOSPITAL BRASIL MAUA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R RICARDO BECHELLI, 439, JARDIM MAUA, MAUA - SP"
+  },
+  {
+    "nome": "HOSPITAL BRASIL SANTO ANDRÉ",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "HOSPITAL DA CRIANÇA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R FRANCISCO MORATO, 0432, BUTANTA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL E MATERNIDADE BRASIL",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R ILHA BELA, 0050, CAMPOS ELISEOS, RIBEIRAO PIRES - SP"
+  },
+  {
+    "nome": "HOSPITAL E MATERNIDADE RIBEIRÃO PIRES",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R DR NICOLAU ASSEF, 0052, CENTRO ALTO, RIBEIRAO PIRES - SP"
+  },
+  {
+    "nome": "HOSPITAL E MATERNIDADE SAO CRISTOVAO",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R AMERICO BRASILIENSE, 0596, CENTRO, SAO BERNARDO DO CAMPO - SP"
+  },
+  {
+    "nome": "HOSPITAL HAPVIDA BRASILIA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "SEPS 715/915, CONJUNTO E, BLOCO B, ASA SUL, BRASILIA - DF"
+  },
+  {
+    "nome": "HOSPITAL JABAQUARA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R DAS PEROBAS, 0344, JABAQUARA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL MATER DEI",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R DOS TAMOIOS, 1939, CENTRO, BELO HORIZONTE - MG"
+  },
+  {
+    "nome": "HOSPITAL MATERNIDADE STAR",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R JOAQUIM MANUEL DA ROCHA, 0028, VILA BELA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL MOGI",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R MANOEL DE OLIVEIRA, 0175, CENTRO, MOGI DAS CRUZES - SP"
+  },
+  {
+    "nome": "HOSPITAL NACOES",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "AV NACOES UNIDAS, 20475, JARDIM PROMISSAO, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL PAMPULHA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "AV AUGUSTO DE LIMA, 1756, BARRO PRETO, BELO HORIZONTE - MG"
+  },
+  {
+    "nome": "HOSPITAL PARAISO",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "AV PARAISO, 0192, PARAISO, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL PONTA GROSSA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R SANTOS DUMONT, 0083, CENTRO, PONTA GROSSA - PR"
+  },
+  {
+    "nome": "HOSPITAL SAO CAETANO",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R NITEROI, 0000, CENTRO, SAO CAETANO DO SUL - SP"
+  },
+  {
+    "nome": "HOSPITAL SAO LUIZ MORUMBI",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R ENG OSCAR AMERICANO, 0840, JARDIM GUEDALA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL SANTA CRUZ",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "AV BATEL, 1889, BATEL, CURITIBA - PR"
+  },
+  {
+    "nome": "HOSPITAL SANTA PAULA",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R DR ALCIDES VIEIRA ARCO, 0140, VILA NOVA CONCEICAO, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL SANTO AMARO",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R MINISTRO ROBERTO CARDOSO ALVES, 0359, SANTO AMARO, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL VERA CRUZ",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "HOSPITAL VILA NOVA STAR",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "AV JOSE ESTIMA FILHO, 0010, PARQUE SANTA BARBARA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL VILLA LOBOS",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R JANGURUCU, 348, PQ DA MOOCA, SAO PAULO - SP"
+  },
+  {
+    "nome": "HOSPITAL VILLALOBOS BAURU",
+    "grupos": [
+      "SERVIÇOS"
+    ],
+    "endereco": "R HENRIQUE SMITH BAYMA, 0015, JARDIM CONTORNO, BAURU - SP"
+  },
+  {
+    "nome": "INSTITUTO PAULISTA DE ELETROENCEFALOGRAFIA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "R DOMINGOS DE MORAIS, 245, VILA MARIANA, SAO PAULO - SP"
+  },
+  {
+    "nome": "J VAZ ACUMULADORES",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV DOS AUTONOMISTAS, 4340, KM 18, OSASCO - SP"
+  },
+  {
+    "nome": "MATRIX",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "R AUGUSTO DE LIMA, 1402, BARRO PRETO, BELO HORIZONTE - MG"
+  },
+  {
+    "nome": "ONCO STAR SP ONCOLOGIA LTDA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "PARANA CLINICAS",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB ALPHAVILLE FACITIES",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB AVICCENA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB CAMPINAS",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB GUARULHOS",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB HOSPITAL DA CRIANÇA JABAQUARA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB HOSPITAL SAO CAETANO",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB JABAQUARA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB SINO BRASILEIRO ASCENSORISTA E RECEPÇÃO",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB VILA NOVA STAR",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV JOSE ESTIMA FILHO, 0010, PARQUE SANTA BARBARA, SAO PAULO - SP"
+  },
+  {
+    "nome": "RB VILA NOVA STAR II",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RB VILLA LOBOS",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "REDE DOR FARMACIA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV JOAO FIRMINO, 250, ASSUNCAO, SAO BERNARDO DO CAMPO - SP"
+  },
+  {
+    "nome": "REDE DOR SA UNIDAD ECAMPINAS",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "RESERVA BASE",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "SANTA CRUZ CURITIBA - SEGURANÇA E",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "SUL AMERICA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV DAS NACOES UNIDAS, 13523, VILA GERTRUDES, SAO PAULO - SP"
+  },
+  {
+    "nome": "URC VIVALLE",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "AV MAJOR MIGUEL NAKAMURA, 150, JD. AQUARIUS, SAO JOSE DOS CAMPOS - SP"
+  },
+  {
+    "nome": "VILA NOVA STAR II",
+    "grupos": [
+      "SEGURANÇA/VIGILÂNCIA",
+      "SERVIÇOS"
+    ],
+    "endereco": "AV JOSE ESTIMA FILHO, 0010, PARQUE SANTA BARBARA, SAO PAULO - SP"
+  },
+  {
+    "nome": "VILA YARA",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": null
+  },
+  {
+    "nome": "DUNAMIS BASE OPERACIONAL",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "RUA ALEGRE, 277, SAO CAETANO DO SUL - SP"
+  },
+  {
+    "nome": "DUNAMIS BASE RH",
+    "grupos": [
+      "OUTROS"
+    ],
+    "endereco": "RUA ROMA, 93, SAO CAETANO DO SUL - SP"
+  }
+]
